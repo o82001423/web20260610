@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>>My Titile</title>
+</head>
+<body>
+    <h1>heading</h1>
+    <a href="http://">Link text</a>
+    <br><br>
+    <img src="img/狐狸.jpg" width="30%" alt="Image Description">
+</body>
+</html>
+
+<script>
+    //bind
+    let myTitle = document.querySelector('title');
+    let myh1 = document.querySelector('h1');
+    let myA = document.querySelector('a');
+
+    console.log('myTitle',myTitle);
+    console.log('myh1',myh1);
+    console.log('myA',myA);
+
+    myh1.addEventListener('click', function name() {
+        console.log('myh1',myh1);
+        myTitle.textContent = 'Title';
+        myh1.textContent = 'Heanding';
+        myA.textContent = 'Link Text';
+        myA.setAttribute('href','https://www.youtube.com/watch?v=i1wMuMZpYng&list=RDi1wMuMZpYng&start_radio=1');
+    });
+</script>

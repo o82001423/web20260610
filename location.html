@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <H1>java script Location</H1>
+    <p id="demo"></p>
+    <button type="button" id="myBtn">get window location</button>
+</body>
+</html>
+
+<script>
+    
+    let myBtn =document.getElementById("myBtn");
+   
+    console.log ('myBtn', myBtn);
+
+    myBtn.addEventListener('click',function () {
+        console.log('myBtn', myBtn);
+
+        // window.location.href="https://www.youtube.com/watch?v=i1wMuMZpYng&list=RDi1wMuMZpYng&start_radio=1"
+        // window.location = "https://3c.ltn.com.tw/news/66384"
+        // 回到上一頁 
+        // window.location.assign ("https://3c.ltn.com.tw/news/66384")
+        // 無法上一頁 
+        // window.location.replace("https://www.google.com");
+
+    });
+    </script>
